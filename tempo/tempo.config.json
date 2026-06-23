@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "install": "cd .. && npm ci --legacy-peer-deps && cd tempo && npm install --legacy-peer-deps",
+    "start": "npm run dev"
+  }
+}

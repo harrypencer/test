@@ -1,0 +1,197 @@
+3fa7da46-3424-4541-bfeb-365d26eba33e|2025-10-01T16:15:00Z|Tempo Introduction - Agent+|active
+19d6dc5e-004a-4ea9-9512-5f5e177c76c3|2025-10-01T19:15:00Z|30 Minute Meeting|canceled
+92ef118e-48c5-40a0-a844-744badd09a8e|2025-10-02T18:45:00Z|30 Minute Meeting|active
+277210af-a115-43b2-af94-c791f6382a33|2025-10-06T14:45:00Z|30 Minute Meeting|active
+84dde576-dc3a-4aea-8884-7e6af1c68975|2025-10-06T17:45:00Z|Tempo Introduction - Agent+|active
+dec915b7-38a3-47dc-a9e1-7d923b7908b5|2025-10-07T18:45:00Z|Hire A Human Consultation ($50 Deposit Required)|canceled
+9a284c69-ade4-4aa1-8939-42660497cef7|2025-10-07T19:15:00Z|Hire A Human Consultation ($50 Deposit Required)|canceled
+74a58186-f25c-4852-84b1-94e468763ba8|2025-10-07T20:15:00Z|Hire A Human Consultation ($50 Deposit Required)|canceled
+bdeb751a-cbf5-4169-a5fb-4a877e1bca7a|2025-10-07T21:15:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+b87daa14-04d2-4daa-a2d0-232483dddb31|2025-10-10T15:15:00Z|Tempo Introduction - Agent+|canceled
+a4ac786c-b76d-4f17-8083-f01fd0a92234|2025-10-14T16:45:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+a1bd4300-80c2-4d6e-bd7a-2e8f181b5828|2025-10-15T14:15:00Z|Tempo Introduction - Agent+|active
+dcc1cfb9-5984-4a94-8533-4f29e08d8cb9|2025-10-16T14:15:00Z|30 Minute Meeting|active
+7b289a5a-c552-4bcd-8ae6-c2380be53b34|2025-10-21T14:15:00Z|Tempo Introduction - Agent+|active
+716ae2bb-5d73-4307-9ddd-e59da234c5fa|2025-10-27T18:15:00Z|Tempo Introduction - Agent+|active
+7466141a-8e24-4115-85c8-6e50f93d4669|2025-10-28T14:45:00Z|Tempo Introduction - Agent+|active
+9c79b707-9634-4de8-bf48-808e0b95b006|2025-10-28T19:15:00Z|30 Minute Meeting|active
+eb5948b0-be6b-41ee-81f1-eeab26e27eb9|2025-10-31T19:45:00Z|Tempo Introduction - Agent+|active
+04c01443-2b30-484a-a0be-09fe00ec1317|2025-11-07T21:15:00Z|30 Minute Meeting|active
+2fa8ba42-4e5c-4cdb-822b-b0c277284a91|2025-11-10T18:15:00Z|30 Minute Meeting|active
+cd78cca5-57b9-47f5-8690-e4c4f41c0354|2025-11-11T21:45:00Z|30 Minute Meeting|active
+2b77ae4a-66ae-4dbe-8f94-e43a619baaf7|2025-11-12T14:15:00Z|30 Minute Meeting|canceled
+2bf54a30-97a6-46e5-aa94-74437bc3337b|2025-11-12T16:30:00Z|30 Minute Meeting|active
+06088bc4-dd2c-45c7-97b9-959fe60034fb|2025-11-12T19:15:00Z|30 Minute Meeting|active
+69d7bd0d-1c1c-47ad-83a5-6266c16391a4|2025-11-13T19:15:00Z|30 Minute Meeting|active
+3bdc0756-2f93-45e8-8933-62ad0fd3c920|2025-11-13T20:15:00Z|30 Minute Meeting|active
+8efda467-2cf2-45dd-8d0a-2ccd3b5b79a3|2025-11-14T16:15:00Z|30 Minute Meeting|active
+3aaa4280-2152-4085-8db0-ddeba4c2495c|2025-11-14T19:15:00Z|30 Minute Meeting|active
+1dd2bdec-c13c-474b-8b65-f04f174bc554|2025-11-17T17:15:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+185dd795-2641-4f16-a377-5b2b08530dd2|2025-11-18T17:15:00Z|30 Minute Meeting|active
+81b367ad-b87f-4033-952e-1ab33a8d8225|2025-11-19T14:15:00Z|Tempo Introduction - Agent+|canceled
+1af077fc-3a31-44a6-9923-c400d09700fb|2025-11-19T19:15:00Z|30 Minute Meeting|active
+2fc2e052-471f-4ef4-8d6d-f2e189cee3d8|2025-11-24T16:15:00Z|30 Minute Meeting|active
+b3978b73-e3fb-4f96-8f38-527e090657c9|2025-11-24T19:45:00Z|30 Minute Meeting|active
+4530950b-7185-4a77-94a0-78246af25eed|2025-11-24T21:45:00Z|Tempo Introduction - Agent+|active
+dc5aca56-cd31-4530-946f-42a68519ac37|2025-11-24T22:15:00Z|Tempo Introduction - Agent+|active
+87698411-863a-4e6b-8ef2-ee60d9353347|2025-11-25T13:45:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+5484264b-39cf-4558-a1ae-c37e973e7666|2025-11-25T15:45:00Z|30 Minute Meeting|active
+4f2d12af-641d-4fb6-aec1-5bf340dc3650|2025-11-26T17:15:00Z|Tempo Introduction - Agent+|canceled
+6cb7c0a0-e141-44de-a38f-a9cea16e67df|2025-11-26T21:15:00Z|Tempo Labs - Introduction|active
+bb2ae26f-7645-4e40-bc58-4c96318edf95|2025-11-27T15:15:00Z|30 Minute Meeting|canceled
+f963f81b-e25b-4199-aa23-62e20509ee63|2025-11-27T15:45:00Z|30 Minute Meeting|active
+7e2f250f-8b84-407c-b6c4-ae2d0cf6ba93|2025-11-27T17:45:00Z|Tempo Introduction - Agent+|active
+6fab4c09-937b-4bf3-b2f4-c5aa3a440de3|2025-12-01T21:15:00Z|Tempo Labs - Re-Engage|active
+b2a0ddf1-ef97-4d87-8038-11838ae1c2bb|2025-12-02T15:45:00Z|30 Minute Meeting|active
+03fd57da-a929-4e83-9b35-90acfb65efdd|2025-12-02T22:15:00Z|20 Minute Meeting|canceled
+efebc42f-85ef-4367-87d0-7941f6794694|2025-12-08T22:15:00Z|30 Minute Meeting|canceled
+b618bd7c-0207-4851-a061-e3bb0aa1ad5d|2025-12-09T13:15:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+c44d5aee-42fc-4ac9-84cb-1920a3df1afe|2025-12-09T22:15:00Z|30 Minute Meeting|active
+acb85a3a-f1f5-478a-a6b0-7631f54d9c23|2025-12-10T12:45:00Z|Hire A Human Consultation ($50 Deposit Required)|active
+7a8c876b-a51c-4c09-8d54-5f153b19b8d7|2025-12-11T15:15:00Z|30 Minute Meeting|active
+bbbc8708-6156-4290-b477-ca0ef5ed33c1|2025-12-15T16:45:00Z|Tempo Introduction - Agent+|active
+a1b4a650-605f-4eae-b994-e8572cc167c0|2025-12-16T15:15:00Z|30 Minute Meeting|active
+ceb333f4-4e3b-4db6-8695-727869a9fbdf|2025-12-17T14:45:00Z|30 Minute Meeting|active
+8434a076-d08b-4353-90ee-d0c11b104512|2025-12-17T15:15:00Z|30 Minute Meeting|active
+2cccda5e-e542-4c00-a6ac-42c763c38287|2025-12-19T14:45:00Z|30 Minute Meeting|active
+f1132750-acf0-449f-83c0-d26911ba61af|2025-12-22T22:15:00Z|Tempo Introduction - Agent+|active
+3a9b9375-6858-47c8-b372-52e646187fb4|2025-12-23T15:15:00Z|30 Minute Meeting|active
+5e7a9deb-6712-4530-b639-c047501279a0|2025-12-29T19:15:00Z|Tempo Introduction - Agent+|active
+41ab8f6d-e8e1-4038-a8db-bdc0ed56e508|2026-01-05T18:15:00Z|30 Minute Meeting|active
+2ad2de73-b8fc-400a-9870-e34a778617f3|2026-01-07T20:15:00Z|30 Minute Meeting|active
+04e63696-72e0-47c8-932c-e79e0e1339e0|2026-01-12T17:15:00Z|30 Minute Meeting|active
+4d1b9e9f-5538-4037-9faf-b72ea4a27c9c|2026-01-13T15:15:00Z|30 Minute Meeting|active
+cfeda37e-6a96-4829-a0c4-1433b4ab4cc8|2026-01-13T15:45:00Z|Tempo Introduction - Agent+|active
+daeddc83-e803-4779-84ef-9e87affffa98|2026-01-15T19:15:00Z|30 Minute Meeting|active
+b30ef7d2-4534-4a4d-ba42-bdce207f124d|2026-01-19T20:15:00Z|30 Minute Meeting|active
+4cbde6ff-83d6-467c-bfb4-8aad68398d75|2026-01-21T14:45:00Z|30 Minute Meeting|active
+335086b7-7e3c-42d7-90c0-b9f536e7a326|2026-01-21T19:15:00Z|30 Minute Meeting|canceled
+22468703-96e3-4675-9c5e-ca0c8e0d5502|2026-01-21T19:15:00Z|30 Minute Meeting|canceled
+b33dfd58-07bd-402a-8f66-e862a7b8d599|2026-01-21T21:45:00Z|30 Minute Meeting|active
+ea5682fe-8724-4b9d-bae5-caef414b1d6c|2026-01-22T14:15:00Z|30 Minute Meeting|active
+31a20cc5-b52e-4a6d-bfc4-bf802fb9b7b8|2026-01-23T17:15:00Z|30 Minute Meeting|active
+173627e6-e395-4963-8c22-8c4821b97cd5|2026-01-23T20:15:00Z|20 Minute Meeting|active
+3786d9ab-c339-4a36-ae99-40d7cfc71b44|2026-01-23T21:45:00Z|Tempo Introduction - Agent+|active
+0f531f76-e085-4d26-9ec9-07bf020f8e10|2026-01-26T17:45:00Z|20 Minute Meeting|canceled
+efea8517-25ca-40e4-8f5a-f0533de3a8ed|2026-01-26T18:15:00Z|30 Minute Meeting|active
+d802442e-bdfa-498e-b59c-9551f114d54e|2026-01-27T15:45:00Z|30 Minute Meeting|active
+025f102b-295b-4696-9da6-b3b917b0de6c|2026-01-28T14:45:00Z|20 Minute Meeting|active
+31040613-585c-4834-b227-968e7eea1d78|2026-01-28T17:15:00Z|30 Minute Meeting|canceled
+cc701707-a29e-435b-9d61-ada0a6ade7dd|2026-01-29T14:15:00Z|30 Minute Meeting|canceled
+46ad3e4a-5b24-47d7-9c13-80b2bb64fa79|2026-01-29T21:45:00Z|30 Minute Meeting|active
+85dd5a9a-cd54-4853-a50d-ed745bb871fd|2026-01-30T16:15:00Z|30 Minute Meeting|canceled
+a0b3dbb6-cb3f-492e-9a34-7c3fd82349c8|2026-01-30T16:45:00Z|30 Minute Meeting|active
+796bfb7e-66fb-4103-b610-9f6fb98403bb|2026-01-30T18:45:00Z|30 Minute Meeting|canceled
+b7de912a-d3d0-42d1-af71-7ef537ea29b2|2026-01-30T19:15:00Z|30 Minute Meeting|active
+444edbfc-664a-4ac3-b9c0-22b6fa6094bc|2026-01-30T19:45:00Z|Tempo Introduction - Agent+|canceled
+97981334-3b7f-4ece-a2cf-c2e1c004a8e3|2026-02-03T16:15:00Z|30 Minute Meeting|active
+ce9ae757-27ed-423c-a75b-b5f72ae351c9|2026-02-03T17:45:00Z|30 Minute Meeting|active
+cad24f38-c681-4d9b-8922-02c98b2fe5a0|2026-02-03T21:45:00Z|30 Minute Meeting|active
+ca594718-30f7-4b56-b09b-dcc9196346c3|2026-02-04T16:00:00Z|30 Minute Meeting|active
+af9c0eb4-6a6f-4fa0-80e2-42d5f9565889|2026-02-05T18:15:00Z|30 Minute Meeting|active
+680d224e-adce-4fd4-8561-966bb90f4bd2|2026-02-06T19:45:00Z|30 Minute Meeting|canceled
+a905da8d-0353-49ac-82b0-a50ebeba0b7d|2026-02-17T15:15:00Z|30 Minute Meeting|active
+7dbce51d-ade4-47cb-a3d8-7e0576b7488c|2026-02-17T17:15:00Z|30 Minute Meeting|active
+f11699fd-fc15-4ace-ada8-4885397bc734|2026-02-17T21:15:00Z|30 Minute Meeting|active
+2c9abcb6-dafd-43d0-b80a-f9a08aabfb7c|2026-02-18T14:45:00Z|30 Minute Meeting|active
+a3a456b0-a236-4a60-941b-6c135ff5a4a4|2026-02-18T19:15:00Z|30 Minute Meeting|active
+3af8b942-f141-4af6-a930-fdebf99e10ce|2026-02-19T21:45:00Z|Tempo Introduction - Agent+|active
+9fec889d-67b7-4375-8ae1-56477179ea73|2026-02-20T19:45:00Z|30 Minute Meeting|canceled
+5b630459-f14b-42c5-8ac3-ae58fbd19eb0|2026-02-20T20:15:00Z|30 Minute Meeting|active
+82773450-a65f-4a1b-a6ec-ea96aa75a268|2026-02-20T20:45:00Z|30 Minute Meeting|active
+dfbd3176-b368-45c6-832e-953e9f6bda45|2026-02-20T21:15:00Z|Tempo Introduction - Agent+|canceled
+8dc2770d-4ef7-414f-bfe7-8e12c304b08e|2026-02-20T22:15:00Z|30 Minute Meeting|active
+efdb26af-48be-4380-98ab-2238d4dde06e|2026-02-23T19:15:00Z|Tempo Introduction - Agent+|canceled
+1885576e-0f63-455b-8208-f9c18c05c4c1|2026-02-24T16:15:00Z|Tempo Introduction - Agent+ | Apex|active
+3a682071-251c-4906-9963-9da011f54571|2026-02-24T18:45:00Z|30 Minute Meeting|active
+a82c0aa9-d155-4647-8821-8b8f0422ac9f|2026-02-24T19:15:00Z|Tempo Introduction - Agent+ | Apex|active
+8ecba2c3-3993-42bb-b98f-b5c0e0d62bf7|2026-02-26T18:45:00Z|30 Minute Meeting|active
+25d8a8d2-ca24-42ab-bd26-aec6cbfc53c4|2026-02-27T19:15:00Z|Tempo Introduction - Agent+ | Apex|active
+3cf4cac4-abc6-4e00-b329-ae23fe378a1b|2026-02-27T20:15:00Z|Tempo Introduction - Agent+|canceled
+995dfa91-9593-44f9-b0a7-8dc73021d248|2026-02-27T20:45:00Z|Tempo Introduction - Agent+|canceled
+60c7c479-c2e6-44a8-a232-17f8ba25dcb4|2026-02-27T22:15:00Z|Tempo Introduction - Agent+ | Apex|active
+80f2144c-b116-4aa3-89fe-e3c3fba90b66|2026-03-02T20:15:00Z|Tempo Introduction - Agent+ | Apex|active
+5448b7ba-cbe1-4c85-87a4-225551a58c8a|2026-03-03T14:45:00Z|Tempo Introduction - Agent+ | Apex|active
+68fd6cc3-a310-43fa-b7f1-725261afdbd3|2026-03-03T20:15:00Z|Tempo Introduction - Agent+ | Apex|active
+f1ff1699-b4ea-449f-bf69-cb9b4081c6f8|2026-03-04T18:45:00Z|Tempo Introduction - Agent+ | Apex|active
+fee413ff-7f91-4381-9410-67acc504219f|2026-03-04T21:15:00Z|Tempo Introduction - Agent+ | Apex|active
+f59b9c64-f260-4efc-bbca-2e6390f207c7|2026-03-05T22:15:00Z|30 Minute Meeting|canceled
+aae85c8c-7500-4512-a129-705f6975be90|2026-03-06T17:15:00Z|30 Minute Meeting|active
+1a7e22e7-6c15-4f8f-9570-3d93b915791a|2026-03-06T21:45:00Z|30 Minute Meeting|active
+484fb21a-51f1-4db3-ad6a-ed5ae777d0ce|2026-03-06T22:15:00Z|Tempo Introduction - Agent+|canceled
+f75cf969-3638-416b-b7cf-0493b2f7bdef|2026-03-09T18:30:00Z|Tempo Introduction - Agent+|active
+1c2cda32-c090-4da4-8c8a-d417f269254e|2026-03-09T19:15:00Z|30 Minute Meeting|active
+afa2e19e-e7bd-4fc9-ad11-6203ab6757a7|2026-03-09T20:45:00Z|Tempo Introduction - Agent+ | Apex|active
+5da335d1-26d2-4399-b396-3ba01a15d989|2026-03-10T00:15:00Z|Tempo Introduction - Agent+|canceled
+01538010-3622-4b38-873c-c561fd037ea3|2026-03-10T14:15:00Z|30 Minute Meeting|canceled
+716e5468-b63e-4df3-b7ba-b56bd2a6da69|2026-03-10T17:30:00Z|30 Minute Meeting|active
+e2e758bd-a23d-46c9-bce8-cc350ae7304f|2026-03-10T17:45:00Z|30 Minute Meeting|canceled
+1b0d4e26-e180-4b57-96f5-c6761b893c68|2026-03-10T18:15:00Z|30 Minute Meeting|active
+7ba90535-4555-44cf-82f5-d9302c7b30e3|2026-03-10T18:45:00Z|30 Minute Meeting|active
+29c82fe2-12f3-416b-a5dd-55886e9dd461|2026-03-10T20:15:00Z|Tempo Introduction - Agent+ | Apex|active
+e3fe6e9e-6388-4370-8f5a-46d136807002|2026-03-10T20:45:00Z|30 Minute Meeting|active
+b83e6162-e4ee-40bb-a3c8-a033cca45c61|2026-03-11T13:15:00Z|30 Minute Meeting|canceled
+0c98659f-22a4-49a7-abdb-feef715b4e5c|2026-03-11T17:45:00Z|30 Minute Meeting|active
+d4bf85e0-5f23-4d6a-a3e8-21e1640a2130|2026-03-11T19:15:00Z|Tempo Introduction - Agent+|active
+05defbe8-92f7-445b-86e6-fd3a8b7eff4e|2026-03-11T19:45:00Z|30 Minute Meeting|active
+6289b166-7fbf-4daf-9a7e-db35a8480bac|2026-03-11T20:15:00Z|Tempo Introduction - Agent+|canceled
+18c55666-2414-4d7d-a0df-7c4057e4f8ac|2026-03-12T13:15:00Z|Tempo Introduction - Agent+|canceled
+ba190790-d1e5-447a-84c5-dfe187e4bf8b|2026-03-12T13:15:00Z|30 Minute Meeting|active
+4f01fe13-dff0-4b84-b8b7-07260c492d20|2026-03-12T16:15:00Z|30 Minute Meeting|canceled
+01649a59-e681-4086-a9e7-251391369e2d|2026-03-12T17:45:00Z|30 Minute Meeting|active
+fe5ad368-a94f-4821-8b50-1f8c5a0c77e2|2026-03-12T19:15:00Z|30 Minute Meeting|active
+12ebfaf9-29ab-45c7-9d98-37b7d6f0c006|2026-03-12T20:15:00Z|30 Minute Meeting|canceled
+511ce1a3-49f1-4778-8437-fdf1cf80022c|2026-03-13T13:15:00Z|30 Minute Meeting|active
+c13801d0-1487-45d6-89af-7423d8311181|2026-03-13T16:45:00Z|Tempo Introduction - Agent+ | Apex|active
+80b56297-6ab5-4266-9ab2-e91482cbc4c1|2026-03-13T18:15:00Z|Tempo Introduction - Agent+ | Apex|active
+9181f8a5-15ee-4fbd-bdfd-34249ecbfff1|2026-03-13T20:45:00Z|20 Minute Meeting|active
+d487825f-9ef3-4fee-a170-46c035337a64|2026-03-16T13:15:00Z|30 Minute Meeting|active
+12a60693-98a2-41ed-82fe-96a52c5aecff|2026-03-16T16:45:00Z|30 Minute Meeting|active
+723f3279-65cf-4ced-b4ef-704a6bf7905f|2026-03-17T15:45:00Z|20 Minute Meeting|active
+aeab28b9-9095-4a8f-b7e3-af5527af2482|2026-03-17T17:15:00Z|20 Minute Meeting|active
+36d6125b-b6c5-47c3-91fa-4b716cca3552|2026-03-17T20:15:00Z|30 Minute Meeting|active
+cd4f28a0-ccf2-45d8-a960-136e94e4f836|2026-03-18T17:45:00Z|Tempo Introduction - Agent+ | Apex|active
+7096f490-5bdf-4429-820c-c448a9c607c6|2026-03-18T19:15:00Z|Tempo Introduction - Agent+ | Apex|active
+482e9d71-4319-4853-8ceb-7a50a165e938|2026-03-19T15:15:00Z|20 Minute Meeting|canceled
+6a2ed70d-3e36-4f5d-ac8f-c7cd3683cbf1|2026-03-19T17:15:00Z|Tempo Introduction - Agent+ | Apex|active
+a4d757f0-884e-48a5-8683-e2c2f00bc232|2026-03-19T18:15:00Z|30 Minute Meeting|active
+15ce0254-b826-4f47-a195-6bb59b4bc1fa|2026-03-20T15:15:00Z|20 Minute Meeting|active
+057f2b5d-cb96-4290-98cc-413cc942a510|2026-03-20T15:45:00Z|30 Minute Meeting|active
+5c91b212-647c-438f-bc47-59f2acfe5f8b|2026-03-20T16:45:00Z|30 Minute Meeting|active
+3265ba31-46f7-4e3e-b632-2ed616d7d1be|2026-03-20T17:15:00Z|30 Minute Meeting|active
+d479052f-e051-49df-a689-a11c66d3da7d|2026-03-20T20:15:00Z|30 Minute Meeting|canceled
+ffa1402c-d2df-47ff-9519-3d00776903d9|2026-03-20T20:45:00Z|30 Minute Meeting|active
+f4a1d330-1a3e-4d71-a746-bd24bc5002aa|2026-03-23T18:45:00Z|30 Minute Meeting|active
+7c2f2cfb-0d65-4dbe-b963-32237b13a8ba|2026-03-24T13:15:00Z|Tempo Introduction - Agent+ | Apex|active
+4f2b2246-8a58-45f4-8f44-20d49c1b5586|2026-03-24T15:15:00Z|30 Minute Meeting|canceled
+69f92cf9-2ebb-486f-afed-96e347a2f68f|2026-03-24T16:45:00Z|20 Minute Meeting|canceled
+e8850f66-39e5-4524-a383-8ffb19c03cd2|2026-03-24T19:15:00Z|30 Minute Meeting|active
+e6c06aa2-1c84-401c-ad4f-9d868691a3a8|2026-03-24T20:15:00Z|30 Minute Meeting|active
+2de8c3f6-8e48-4c87-9183-dcc367c92557|2026-03-24T20:45:00Z|20 Minute Meeting|active
+dd8708a8-2b21-4cf0-8764-0c73940d3ae1|2026-03-24T21:15:00Z|20 Minute Meeting|active
+33841426-8a9d-4dce-a3e3-42042b87ba96|2026-03-25T13:15:00Z|20 Minute Meeting|active
+3744e7bb-406c-4629-8fa9-d1fd08d53a90|2026-03-25T18:15:00Z|20 Minute Meeting|active
+16467ab0-51ec-421f-aa69-040a29b4ca69|2026-03-25T18:45:00Z|20 Minute Meeting|active
+0a1b8fcf-08a5-4bef-acb6-482cac2d22ca|2026-03-25T19:15:00Z|20 Minute Meeting|active
+b57addc4-a32e-44bd-a8c7-ddb2e39d1a9f|2026-03-26T16:45:00Z|30 Minute Meeting|canceled
+4ec3a46d-cf44-4143-b9f5-da8568ae1d32|2026-03-26T18:15:00Z|30 Minute Meeting|canceled
+3438dd4e-8a13-40fd-8f33-2ff5148e48c8|2026-03-26T21:15:00Z|Tempo Introduction - Agent+|active
+ae10b84c-38eb-4004-b671-fd0fc41ead3a|2026-03-27T13:15:00Z|30 Minute Meeting|active
+d61209ea-0972-4c87-81e3-6ecd2e2275cd|2026-03-27T14:45:00Z|20 Minute Meeting|active
+7dbf322e-562a-42ff-a97c-1bef2dd22bcf|2026-03-27T16:45:00Z|30 Minute Meeting|active
+b8090a3e-7071-4ce1-9540-e437bd6699b4|2026-03-27T17:15:00Z|30 Minute Meeting|active
+19ce9858-1a5e-4068-abb8-1ad84f5dd475|2026-03-27T19:15:00Z|30 Minute Meeting|active
+35352a84-930f-49b0-a3b4-cc6fac7a138f|2026-03-30T13:15:00Z|Tempo Introduction - Agent+ | Apex|active
+340ca4c4-1400-42e1-a7f4-2d733e2a57a0|2026-03-30T21:15:00Z|30 Minute Meeting|active
+16917a84-767a-4756-a1d4-d476b5e1170b|2026-03-31T16:15:00Z|20 Minute Meeting|active
+8504a170-0dc2-4268-8edd-c3678c634f57|2026-03-31T16:45:00Z|30 Minute Meeting|canceled
+5bf064aa-586f-4a69-8055-6c207ef49c96|2026-03-31T18:15:00Z|30 Minute Meeting|active
+6be7081e-6868-4ce4-94e4-2c14e88f4802|2026-04-01T18:15:00Z|30 Minute Meeting|active
+25a58d5f-fb5e-4a7f-9d16-9239df714c9b|2026-04-02T13:15:00Z|30 Minute Meeting|active
+4e3808a9-d1cc-4f70-98cd-55748a2d6afd|2026-04-02T18:15:00Z|30 Minute Meeting|canceled
+3871dde6-61a5-4781-9255-272063fcbca4|2026-04-03T18:45:00Z|20 Minute Meeting|active
+b431e866-3f63-45a2-a1ca-c4a99ed578fd|2026-04-06T16:15:00Z|30 Minute Meeting|active
+5fc62ad2-31a1-4859-9d9d-c57b19d2a3fb|2026-04-06T16:45:00Z|30 Minute Meeting|canceled
+1f104944-daf4-44df-8bdb-b792b3820a4c|2026-04-06T21:15:00Z|30 Minute Meeting|active
+92b3fe2a-a7c9-4226-acff-486d77cfc30f|2026-04-08T19:45:00Z|Tempo Introduction - Agent+ | Apex|active
+aaeeedad-1d65-4add-a20c-786c71b25c57|2026-04-09T19:45:00Z|30 Minute Meeting|active

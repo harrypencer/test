@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tempo Agent+ Deal Source Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f1117; color: #e0e0e0; padding: 30px; }
+  h1 { text-align: center; font-size: 28px; margin-bottom: 4px; color: #fff; }
+  .subtitle { text-align: center; color: #888; margin-bottom: 40px; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1400px; margin: 0 auto; }
+  .card { background: #1a1d27; border-radius: 16px; padding: 28px; border: 1px solid #2a2d3a; }
+  .card-full { grid-column: 1 / -1; }
+  .card h2 { font-size: 15px; color: #aaa; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+  .kpi-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-bottom: 30px; max-width: 1400px; margin: 0 auto 30px; }
+  .kpi { background: #1a1d27; border-radius: 16px; padding: 20px; border: 1px solid #2a2d3a; text-align: center; }
+  .kpi .number { font-size: 28px; font-weight: 700; color: #fff; }
+  .kpi .label { font-size: 11px; color: #888; margin-top: 6px; text-transform: uppercase; letter-spacing: 1px; }
+  .kpi.green .number { color: #4ade80; }
+  .kpi.blue .number { color: #60a5fa; }
+  .kpi.yellow .number { color: #facc15; }
+  .kpi.red .number { color: #f87171; }
+  .kpi.purple .number { color: #c084fc; }
+  .kpi.cyan .number { color: #22d3ee; }
+  canvas { max-height: 380px; }
+  .bar-chart-container { position: relative; height: 380px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; padding: 10px 12px; color: #888; border-bottom: 1px solid #2a2d3a; font-weight: 500; text-transform: uppercase; font-size: 10px; letter-spacing: 1px; }
+  td { padding: 10px 12px; border-bottom: 1px solid #1f2230; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .badge-green { background: rgba(74,222,128,0.15); color: #4ade80; }
+  .badge-red { background: rgba(248,113,113,0.15); color: #f87171; }
+  .badge-yellow { background: rgba(250,204,21,0.15); color: #facc15; }
+  .badge-blue { background: rgba(96,165,250,0.15); color: #60a5fa; }
+  .badge-purple { background: rgba(192,132,252,0.15); color: #c084fc; }
+  .badge-cyan { background: rgba(34,211,238,0.15); color: #22d3ee; }
+  .insight { background: #1e2235; border-left: 3px solid #60a5fa; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-top: 14px; font-size: 13px; line-height: 1.6; }
+  .insight strong { color: #60a5fa; }
+  .rec { background: #1a2e1a; border-left: 3px solid #4ade80; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-top: 10px; font-size: 13px; line-height: 1.6; }
+  .rec strong { color: #4ade80; }
+  .warn { background: #2e2a1a; border-left: 3px solid #facc15; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-top: 10px; font-size: 13px; line-height: 1.6; }
+  .warn strong { color: #facc15; }
+  .section-label { text-align: center; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: #555; margin: 10px 0 20px; max-width: 1400px; margin-left: auto; margin-right: auto; }
+</style>
+</head>
+<body>
+
+<h1>Tempo Agent+ Deal Source Dashboard</h1>
+<p class="subtitle">Harry's 40 deals with verified source attribution (excludes Vellora - not a real opp)</p>
+
+<!-- KPIs -->
+<div class="kpi-row">
+  <div class="kpi green">
+    <div class="number">40</div>
+    <div class="label">Total Deals</div>
+  </div>
+  <div class="kpi green">
+    <div class="number">15</div>
+    <div class="label">Won</div>
+  </div>
+  <div class="kpi purple">
+    <div class="number">6</div>
+    <div class="label">Proposal</div>
+  </div>
+  <div class="kpi blue">
+    <div class="number">13</div>
+    <div class="label">In Progress</div>
+  </div>
+  <div class="kpi red">
+    <div class="number">4</div>
+    <div class="label">Lost</div>
+  </div>
+  <div class="kpi cyan">
+    <div class="number">$517K</div>
+    <div class="label">Won Revenue</div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <!-- 1. Total Pipeline Value by Channel -->
+  <div class="card card-full">
+    <h2>Total Pipeline Value by Channel (All Stages)</h2>
+    <div class="bar-chart-container">
+      <canvas id="pipelineByChannel"></canvas>
+    </div>
+  </div>
+
+  <!-- 2. Won Revenue by Channel -->
+  <div class="card">
+    <h2>Won Revenue by Channel</h2>
+    <canvas id="wonByChannel"></canvas>
+  </div>
+
+  <!-- 3. Deal Count by Channel -->
+  <div class="card">
+    <h2>Deal Count by Channel</h2>
+    <canvas id="countByChannel"></canvas>
+  </div>
+
+  <!-- 4. Win Rate by Channel -->
+  <div class="card">
+    <h2>Conversion Funnel by Channel</h2>
+    <canvas id="funnelByChannel"></canvas>
+  </div>
+
+  <!-- 5. Avg Deal Size by Channel -->
+  <div class="card">
+    <h2>Avg Won Deal Size by Channel</h2>
+    <canvas id="avgDealByChannel"></canvas>
+  </div>
+
+  <!-- 6. Detailed Breakdown Table -->
+  <div class="card card-full">
+    <h2>Channel Performance Breakdown</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Channel</th>
+          <th>Total Deals</th>
+          <th>Won</th>
+          <th>Proposal</th>
+          <th>In Progress</th>
+          <th>Lost</th>
+          <th>Won Revenue</th>
+          <th>Total Pipeline</th>
+          <th>Win Rate</th>
+          <th>Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Meta Ads</strong></td>
+          <td>8</td>
+          <td>2</td>
+          <td>5</td>
+          <td>1</td>
+          <td>0</td>
+          <td>$108,000</td>
+          <td>$486,000</td>
+          <td>25%</td>
+          <td><span class="badge badge-green">Highest Pipeline</span></td>
+        </tr>
+        <tr>
+          <td><strong>Outbound (Harry + Panos)</strong></td>
+          <td>14</td>
+          <td>3</td>
+          <td>0</td>
+          <td>9</td>
+          <td>2</td>
+          <td>$106,000</td>
+          <td>$195,500</td>
+          <td>21%</td>
+          <td><span class="badge badge-yellow">Volume Play</span></td>
+        </tr>
+        <tr>
+          <td><strong>Inbound (Product + Search)</strong></td>
+          <td>7</td>
+          <td>5</td>
+          <td>0</td>
+          <td>2</td>
+          <td>0</td>
+          <td>$64,000</td>
+          <td>$77,500</td>
+          <td><strong>71%</strong></td>
+          <td><span class="badge badge-green">Best Win Rate</span></td>
+        </tr>
+        <tr>
+          <td><strong>Referral</strong></td>
+          <td>4</td>
+          <td>2</td>
+          <td>1</td>
+          <td>1</td>
+          <td>0</td>
+          <td>$31,000</td>
+          <td>$146,500</td>
+          <td><strong>50%</strong></td>
+          <td><span class="badge badge-green">Highest Quality</span></td>
+        </tr>
+        <tr>
+          <td><strong>Upsell / Existing Client</strong></td>
+          <td>3</td>
+          <td>1</td>
+          <td>0</td>
+          <td>1</td>
+          <td>1</td>
+          <td>$200,000</td>
+          <td>$252,000</td>
+          <td>33%</td>
+          <td><span class="badge badge-purple">Largest Deals</span></td>
+        </tr>
+        <tr>
+          <td><strong>Re-engagement</strong></td>
+          <td>4</td>
+          <td>2</td>
+          <td>0</td>
+          <td>1</td>
+          <td>1</td>
+          <td>$11,500</td>
+          <td>$16,000</td>
+          <td>50%</td>
+          <td><span class="badge badge-yellow">Small Deals</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 7. Individual Deal Detail -->
+  <div class="card card-full">
+    <h2>All Deals by Channel</h2>
+    <table>
+      <thead>
+        <tr><th>Deal</th><th>Channel</th><th>MRR</th><th>Value</th><th>Stage</th></tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="5" style="color:#4ade80;font-weight:700;padding-top:16px">META ADS</td></tr>
+        <tr><td>SQUAN</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Silva Vitals (Level Up)</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Athletes Cinema</td><td>Meta Ads</td><td>$9,000/mo</td><td>$108K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>Remedy Solutions</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>Simpolar</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>PBFocus</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>PreKon</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>Oryx DTR</td><td>Meta Ads</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+
+        <tr><td colspan="5" style="color:#fb923c;font-weight:700;padding-top:16px">OUTBOUND (HARRY + PANOS)</td></tr>
+        <tr><td>Hayad</td><td>Outbound Harry</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Secunetics</td><td>Outbound Harry (call)</td><td>$4,000</td><td>$48K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Ontra Mobility</td><td>Outbound Harry</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>MarginFront</td><td>Outbound</td><td>$4,500/mo</td><td>$54K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Sahib AI</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>MyAgent</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Ailtir</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Acmology</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>WareStack</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>RealSavvy</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>SkillsBridge.AI</td><td>Outbound</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Modiv</td><td>Outbound Re-engagement</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>NoBul</td><td>Outbound Harry</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-red">Lost</span></td></tr>
+        <tr><td>Unitpay</td><td>Outbound Harry/Panos</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-red">Lost</span></td></tr>
+
+        <tr><td colspan="5" style="color:#22d3ee;font-weight:700;padding-top:16px">INBOUND (PRODUCT + SEARCH)</td></tr>
+        <tr><td>Novii</td><td>Inbound Product</td><td>$4,000</td><td>$48K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Veilion</td><td>Inbound</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Everest</td><td>Inbound</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Core Cast</td><td>Inbound Product</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Lishka</td><td>Inbound Product</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Citizen</td><td>Inbound Search</td><td>$9,000</td><td>$9K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Bankwell</td><td>Inbound Bookface</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+
+        <tr><td colspan="5" style="color:#4ade80;font-weight:700;padding-top:16px">REFERRAL</td></tr>
+        <tr><td>BON</td><td>Referral (Tom)</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Food Hero</td><td>Referral (Lishka)</td><td>$7,500</td><td>$27K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Atri Tech (Dirt View)</td><td>Referral / WOM</td><td>$9,000/mo</td><td>$108K</td><td><span class="badge badge-purple">Proposal</span></td></tr>
+        <tr><td>Rising Seer</td><td>Referral (Josh)</td><td>$7,500</td><td>$7.5K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+
+        <tr><td colspan="5" style="color:#c084fc;font-weight:700;padding-top:16px">UPSELL / EXISTING CLIENT</td></tr>
+        <tr><td>Mindspirit</td><td>Upsell</td><td>$16,000</td><td>$200K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>The Aetherius Society</td><td>Hire a Human / Upsell</td><td>$4,000/mo</td><td>$48K</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Thando</td><td>Upsell Product</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-red">Lost</span></td></tr>
+
+        <tr><td colspan="5" style="color:#facc15;font-weight:700;padding-top:16px">RE-ENGAGEMENT</td></tr>
+        <tr><td>Mastermind (Mapster)</td><td>Re-engagement Outbound/Harry</td><td>$4,000</td><td>$4K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>Dialogue</td><td>Inbound Re-engagement</td><td>$7,500</td><td>$7.5K</td><td><span class="badge badge-green">Won</span></td></tr>
+        <tr><td>RNMKR</td><td>Re-engagement Inbound</td><td>$4,500</td><td>--</td><td><span class="badge badge-blue">In Progress</span></td></tr>
+        <tr><td>Nellakram</td><td>Re-engagement</td><td>$4,500</td><td>$4.5K</td><td><span class="badge badge-red">Lost</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 8. Strategic Recommendations -->
+  <div class="card card-full">
+    <h2>Strategic Recommendations</h2>
+
+    <div class="rec">
+      <strong>1. DOUBLE DOWN: Meta Ads</strong> -- $486K total pipeline from 8 deals. 2 won ($108K -- SQUAN + Silva Vitals), 5 at proposal stage. 25% win rate and climbing. If even 2-3 of those proposals close, that's $162K-$270K in new revenue on top of the $108K already won.
+    </div>
+
+    <div class="rec">
+      <strong>2. PROTECT AND GROW: Inbound</strong> -- 71% win rate (5 of 7 deals). Zero losses. These leads come pre-qualified through your product and convert almost automatically. Invest in SEO, product-led growth, and making the "Hire a Human" CTA more prominent.
+    </div>
+
+    <div class="rec">
+      <strong>3. SYSTEMATIZE: Referrals</strong> -- 50% win rate, 0 losses, and the Atri Tech deal at proposal is $108K. Your referral chain is already working (Lishka referred Food Hero). Build a formal program -- even a simple ask after onboarding could 2-3x this channel.
+    </div>
+
+    <div class="warn">
+      <strong>4. REFINE: Outbound</strong> -- Highest volume (14 deals) but only 3 won and 2 lost. Your personal outbound (Harry) has won $106K (Hayad, Secunetics, Ontra). Panos outbound has 0 wins and 0 at proposal. Consider: redirect Panos effort toward higher-quality targeting, or shift budget to Meta Ads.
+    </div>
+
+    <div class="warn">
+      <strong>5. PROTECT: Upsells</strong> -- Mindspirit alone is $200K (43% of all won revenue). Upsells have the highest deal size by far. Prioritize client success and expansion conversations with existing clients.
+    </div>
+
+    <div class="insight">
+      <strong>THE BIG PICTURE:</strong> Your won revenue ($517K) breaks down as: Upsell 39% ($200K) | Meta Ads 21% ($108K) | Outbound Harry 21% ($106K) | Inbound 12% ($64K) | Referral 6% ($31K) | Re-engage 2% ($11.5K). Meta Ads has jumped to #2 in won revenue with Silva Vitals closing, plus $378K at proposal stage. The formula: Meta Ads for volume + growing wins, Inbound for reliability, Referrals for quality, and Outbound Harry for strategic targets.
+    </div>
+  </div>
+
+</div>
+
+<script>
+const c = {
+  green: '#4ade80', blue: '#60a5fa', yellow: '#facc15',
+  red: '#f87171', purple: '#c084fc', orange: '#fb923c',
+  cyan: '#22d3ee', pink: '#f472b6'
+};
+
+const channels = ['Meta Ads', 'Outbound', 'Inbound', 'Referral', 'Upsell', 'Re-engage'];
+const channelColors = [c.blue, c.orange, c.cyan, c.green, c.purple, c.yellow];
+
+// 1. Total Pipeline by Channel (horizontal bar)
+new Chart(document.getElementById('pipelineByChannel'), {
+  type: 'bar',
+  data: {
+    labels: channels,
+    datasets: [{
+      label: 'Total Pipeline ($)',
+      data: [486000, 195500, 77500, 146500, 252000, 16000],
+      backgroundColor: channelColors,
+      borderRadius: 8, barPercentage: 0.65
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false, indexAxis: 'y',
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => '$' + ctx.raw.toLocaleString() } } },
+    scales: {
+      x: { grid: { color: '#2a2d3a' }, ticks: { color: '#888', callback: v => '$' + (v/1000) + 'K' } },
+      y: { grid: { display: false }, ticks: { color: '#e0e0e0', font: { size: 13, weight: '600' } } }
+    }
+  }
+});
+
+// 2. Won Revenue by Channel (doughnut)
+new Chart(document.getElementById('wonByChannel'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Upsell $200K', 'Meta Ads $108K', 'Outbound $106K', 'Inbound $64K', 'Referral $31K', 'Re-engage $11.5K'],
+    datasets: [{ data: [200000, 108000, 106000, 64000, 31000, 11500], backgroundColor: [c.purple, c.blue, c.orange, c.cyan, c.green, c.yellow], borderWidth: 0 }]
+  },
+  options: { responsive: true, plugins: { legend: { position: 'right', labels: { color: '#ccc', padding: 10, font: { size: 11 } } } } }
+});
+
+// 3. Deal Count by Channel (doughnut)
+new Chart(document.getElementById('countByChannel'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Outbound (14)', 'Meta Ads (8)', 'Inbound (7)', 'Referral (4)', 'Re-engage (4)', 'Upsell (3)'],
+    datasets: [{ data: [14, 8, 7, 4, 4, 3], backgroundColor: [c.orange, c.blue, c.cyan, c.green, c.yellow, c.purple], borderWidth: 0 }]
+  },
+  options: { responsive: true, plugins: { legend: { position: 'right', labels: { color: '#ccc', padding: 10, font: { size: 11 } } } } }
+});
+
+// 4. Conversion Funnel (stacked bar)
+new Chart(document.getElementById('funnelByChannel'), {
+  type: 'bar',
+  data: {
+    labels: channels,
+    datasets: [
+      { label: 'Won', data: [2, 3, 5, 2, 1, 2], backgroundColor: c.green, borderRadius: 4 },
+      { label: 'Proposal', data: [5, 0, 0, 1, 0, 0], backgroundColor: c.purple, borderRadius: 4 },
+      { label: 'In Progress', data: [1, 9, 2, 1, 1, 1], backgroundColor: c.blue, borderRadius: 4 },
+      { label: 'Lost', data: [0, 2, 0, 0, 1, 1], backgroundColor: c.red, borderRadius: 4 }
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { labels: { color: '#ccc', font: { size: 11 } } } },
+    scales: {
+      x: { stacked: true, grid: { display: false }, ticks: { color: '#aaa', font: { size: 11 } } },
+      y: { stacked: true, grid: { color: '#2a2d3a' }, ticks: { color: '#888' } }
+    }
+  }
+});
+
+// 5. Avg Won Deal Size
+new Chart(document.getElementById('avgDealByChannel'), {
+  type: 'bar',
+  data: {
+    labels: ['Upsell', 'Meta Ads', 'Outbound', 'Referral', 'Inbound', 'Re-engage'],
+    datasets: [{
+      label: 'Avg Won Deal ($)',
+      data: [200000, 54000, 35333, 15500, 12800, 5750],
+      backgroundColor: [c.purple, c.blue, c.orange, c.green, c.cyan, c.yellow],
+      borderRadius: 8, barPercentage: 0.6
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => '$' + ctx.raw.toLocaleString() } } },
+    scales: {
+      x: { grid: { display: false }, ticks: { color: '#aaa', font: { size: 11 } } },
+      y: { grid: { color: '#2a2d3a' }, ticks: { color: '#888', callback: v => '$' + (v/1000) + 'K' } }
+    }
+  }
+});
+</script>
+</body>
+</html>

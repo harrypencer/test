@@ -1,0 +1,3 @@
+/* Tailwind + project tokens now live in globals.css (Tempo-managed entry).
+   This file is kept only so the existing main.tsx import stays valid and is
+   intentionally empty to avoid emitting a second Tailwind build / preflight. */
