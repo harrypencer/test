@@ -87,5 +87,5 @@ export const AdminDashboardTactical: TempoStoryboard = {
 export const AdminDashboardOperator: TempoStoryboard = {
   render: () => <Admindashboardoperator />,
   name: "Admin Dashboard — Operator",
-  layout: { x: 0, y: 5340, width: 1280, height: 820 },
+  layout: { x: 0, y: 5340, width: 100, height: 100 },
 };
